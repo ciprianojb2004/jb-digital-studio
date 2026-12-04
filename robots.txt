@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Add your sitemap once the final domain is live:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
